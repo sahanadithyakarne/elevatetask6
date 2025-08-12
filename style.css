@@ -1,0 +1,89 @@
+:root {
+  font-family: system-ui, Segoe UI, Roboto, Arial;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f7f7f9;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(20, 20, 30, 0.06);
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cfcfd4;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.error {
+  color: #b00020;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  display: block;
+  min-height: 1.1em;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #1f7aed;
+  color: #fff;
+}
+
+button[type="reset"] {
+  background: #e6e6e6;
+}
+
+#formMessage {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+#formMessage.success {
+  color: green;
+}
+
+#formMessage.error {
+  color: #b00020;
+}
